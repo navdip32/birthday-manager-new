@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(45deg, #ff0080, #ff8c00, #40e0d0);
+  background-size: 600% 600%;
+  animation: bgMove 10s ease infinite;
+  overflow: hidden;
+  text-align: center;
+  color: white;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: popIn 1s ease forwards;
+}
+
+@keyframes popIn {
+  0% { transform: translate(-50%, -50%) scale(0) rotate(720deg); }
+  100% { transform: translate(-50%, -50%) scale(1) rotate(0deg); }
+}
+
+h1 {
+  font-size: 3rem;
+  text-shadow: 3px 3px black;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 30px;
+  background: yellow;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.2) rotate(10deg);
+  background: red;
+  color: white;
+}
+
+.spinOut {
+  animation: spinAway 1s forwards;
+}
+
+@keyframes spinAway {
+  0% { transform: scale(1) rotate(0); opacity: 1; }
+  100% { transform: scale(0) rotate(720deg); opacity: 0; }
+}
+
+img {
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px black;
+}

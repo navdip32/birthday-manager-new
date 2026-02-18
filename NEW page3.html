@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BREAKING NEWS 2026</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+    }
+
+    /* BREAKING NEWS TOP BAR */
+    .breaking-bar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: red;
+      color: white;
+      font-size: 2rem;
+      font-weight: bold;
+      padding: 10px;
+      animation: flashBar 0.7s infinite alternate;
+      z-index: 999;
+    }
+
+    @keyframes flashBar {
+      from { background: red; }
+      to { background: darkred; }
+    }
+
+    /* NEWS TICKER */
+    .ticker {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: yellow;
+      color: black;
+      font-weight: bold;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .ticker-text {
+      display: inline-block;
+      padding-left: 100%;
+      animation: scrollTicker 15s linear infinite;
+    }
+
+    @keyframes scrollTicker {
+      from { transform: translateX(0); }
+      to { transform: translateX(-100%); }
+    }
+
+    /* MAIN CONTENT */
+    .news-container {
+      position: absolute;
+      top: 55%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translate(-50%, -60%); }
+      to { opacity: 1; transform: translate(-50%, -50%); }
+    }
+
+    .trophy {
+      width: 400px;
+      animation: zoomSpin 2s ease forwards;
+    }
+
+    @keyframes zoomSpin {
+      0% { transform: scale(0) rotate(-360deg); opacity: 0; }
+      100% { transform: scale(1) rotate(0deg); opacity: 1; }
+    }
+
+    .reporter {
+      position: fixed;
+      right: 20px;
+      bottom: 80px;
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 10px;
+      animation: slideIn 2s ease forwards;
+    }
+
+    @keyframes slideIn {
+      from { right: -300px; }
+      to { right: 20px; }
+    }
+
+  </style>
+
+  <script>
+    window.onload = function() {
+      const anthem = document.getElementById("anthem");
+      anthem.volume = 0.7;
+      anthem.play().catch(() => {});
+    }
+  </script>
+</head>
+<body>
+
+  <!-- ANTHEM -->
+  <audio id="anthem" autoplay>
+    <source src="anthem.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- BREAKING NEWS BAR -->
+  <div class="breaking-bar">
+    🚨 BREAKING NEWS 🚨 ARSENAL WIN CHAMPIONS LEAGUE 2026 🚨
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="news-container">
+    <h1>HISTORIC SCENES</h1>
+    <h2>ARSENAL ARE EUROPEAN CHAMPIONS 🏆</h2>
+
+    <img class="trophy"
+      src="https://i.imgur.com/3ZQ3Z4K.png"
+      alt="Funny Arsenal Cartoon Celebration">
+
+    <p style="max-width:600px;margin:auto;font-size:1.2rem;">
+      Experts are calling this:
+      <br><br>
+      "The greatest miracle since WiFi started working on the first try."
+      <br><br>
+      Rival fans currently unavailable for comment.
+      <br><br>
+      If Arsenal can win it in 2026...
+      Boss, this year is YOUR year.
+    </p>
+
+    <h2 style="margin-top:20px;">🎉 HAPPY BIRTHDAY LEGEND 🎉</h2>
+  </div>
+
+  <!-- FAKE REPORTER POPUP -->
+  <div class="reporter">
+    🎤 Live Reporter:  
+    "Scenes of pure disbelief.  
+    Scientists confirm this timeline is unstable."
+  </div>
+
+  <!-- NEWS TICKER -->
+  <div class="ticker">
+    <div class="ticker-text">
+      Arsenal complete historic treble •
+      Pep seen questioning reality •
+      VAR confirms this is not a simulation •
+      Birthday manager officially promoted to Legend Status •
+    </div>
+  </div>
+
+</body>
+</html>

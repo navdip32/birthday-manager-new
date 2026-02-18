@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Birthday Chaos</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function nextPage() {
+      document.querySelector('.container').classList.add('spinOut');
+      setTimeout(() => {
+        window.location.href = "page3.html";
+      }, 1000);
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h1>HAPPY BIRTHDAY!!! 🎂</h1>
+
+    <img src="https://media.giphy.com/media/g5R9dok94mrIvplmZd/giphy.gif" 
+         alt="Michael Scott Birthday">
+
+    <h2>
+      Even Michael Scott took time off from managing Dunder Mifflin  
+      to personally celebrate YOU.  
+    </h2>
+
+    <p style="font-size:1.3rem; max-width:600px; margin:auto;">
+      Another year older.  
+      Still the best manager.  
+      Still pretending to understand Excel formulas.  
+      Still saying "let’s circle back" like it means something.  
+      <br><br>
+      But honestly... we wouldn’t survive without you. 😌
+    </p>
+
+    <br>
+    <button onclick="nextPage()">It Gets Better 👀</button>
+  </div>
+</body>
+</html>
